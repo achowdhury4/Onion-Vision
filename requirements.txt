@@ -1,0 +1,6 @@
+
+ultralytics==8.3.221
+opencv-python>=4.8
+numpy>=1.26
+# For RealSense on macOS; if it fails to install, try pyrealsense2 on Linux
+pyrealsense2-macosx; platform_system == "Darwin"
